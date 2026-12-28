@@ -1,10 +1,11 @@
 # cachecap
 
-cachecap keeps the developer caches on your computer below the limits that you set.
+cachecap helps you keep free space on the disk of your computer. It has two functions for developers:
 
-Package managers keep a copy of each package that they download. Build tools keep the files that they make. If you start many projects, your disk fills with files that you do not use again.
+- **Limits for caches:** You set a maximum size for each language. cachecap keeps the packages and builds that you use most, and deletes the other files first.
+- **Clean up:** You select other large items, and cachecap clears them one time. Examples are `node_modules`, worktrees of coding agents, Docker images, simulators, emulators, app caches, and AI models.
 
-With cachecap, you set a maximum size for each language. cachecap keeps the packages that your projects use most. It deletes the other packages first.
+Package managers keep a copy of each package that they download. Build tools and coding agents keep the files that they make. If you start many projects, your disk fills with files that you do not use again.
 
 ![The downloads tab of cachecap, with a limit for each language](docs/screenshots/downloads.png)
 
